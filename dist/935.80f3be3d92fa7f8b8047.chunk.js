@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkreact18_webpack_demo=self.webpackChunkreact18_webpack_demo||[]).push([[935],{935(e,a,c){c.r(a),c.d(a,{default:()=>n});var t=c(540);function n(){return t.createElement("h2",null,"This component is lazy loaded 🚀")}}}]);
